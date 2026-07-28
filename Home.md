@@ -15,6 +15,6 @@ sequenceDiagram
     iframe->>iframe: render mermaid
 ```
 
-<img width="372" height="182" alt="PE DRAWIO drawio" src="https://github.com/user-attachments/assets/d5d6138f-de5f-437d-b79a-c85e2b76c384" />
+![alt](url)
 
 
